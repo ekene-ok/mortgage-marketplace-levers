@@ -1,0 +1,74 @@
+metric,value
+leads_per_day_before,287.0952380952381
+leads_per_day_drop,561.7857142857143
+minutes_before,4.3
+minutes_drop,22.1
+submission_before,0.14198042793166363
+submission_drop,0.08556897647806738
+cost_per_funded_before,328.29624134520276
+cost_per_funded_drop,849.1627469426153
+funded_per_day_before,32.095238095238095
+funded_per_day_drop,37.964285714285715
+submission_under_5,0.14495227748894235
+submission_over_hour,0.051176470588235295
+connect_under_5,0.6593078295957167
+connect_over_hour,0.3164705882352941
+sdr_load_drop,1.7023928571428573
+advisor_renewal_share_before,0.17821712018140576
+advisor_renewal_share_drop,0.0015943877551020409
+reached_early_later,0.6047957371225577
+retention_later,0.7726465364120781
+retention_before,0.8672150411280846
+top_fifth_value_share,0.37400267396514203
+net_as_run,25920900.0
+net_cap,26330710.0
+net_short_qual,22797800.0
+net_protect,25076500.0
+net_cap_protect,26304010.0
+cap_gain,409810.0
+short_qual_loss,3123100.0
+protect_loss,844400.0
+cap_spend_saved,617210.0
+cap_funded_lost,233.0
+spend_per_extra_funded,2648.969957081545
+extra_new_lending_gain,128390.0
+extra_renewal_loss,538200.0
+short_qual_submission,0.11033908189619261
+short_qual_reached_early,0.5803846153846154
+as_run_reached_early,0.8288461538461539
+cap_reached_early,1.0
+as_run_retention,0.8125
+cap_retention,0.849423076923077
+seed_runs,50.0
+net_cap_when_behind,26746060.0
+cap_when_behind_gain,825160.0
+cap_when_behind_spend_saved,142960.0
+cap_when_behind_funded,6000.0
+as_run_funded,5955.0
+cap_when_behind_reached_early,1.0
+seeds_always_cap_median,-243195.0
+seeds_always_cap_p10,-385676.5
+seeds_always_cap_p90,-74759.49999999996
+seeds_always_cap_share_positive,0.08
+seeds_cap_when_behind_median,75560.0
+seeds_cap_when_behind_p10,-3753.9999999999977
+seeds_cap_when_behind_p90,267076.00000000006
+seeds_cap_when_behind_share_positive,0.86
+seeds_short_qual_median,-3122650.0
+seeds_short_qual_p10,-3337910.0
+seeds_short_qual_p90,-2866110.0
+seeds_short_qual_share_positive,0.0
+seeds_protect_median,-530900.0
+seeds_protect_p10,-736100.0
+seeds_protect_p90,-343770.0
+seeds_protect_share_positive,0.0
+seeds_when_behind_beats_always,1.0
+sens_always_cap_Paid leads in the drop as good as usual,3062510.0
+sens_cap_when_behind_Paid leads in the drop as good as usual,3326360.0
+sens_short_qual_Paid leads in the drop as good as usual,-912000.0
+sens_always_cap_Four more advisors,-550790.0
+sens_cap_when_behind_Four more advisors,0.0
+sens_short_qual_Four more advisors,-2417000.0
+sens_always_cap_Rate drop lasts eight weeks,1803405.0
+sens_cap_when_behind_Rate drop lasts eight weeks,2169230.0
+sens_short_qual_Rate drop lasts eight weeks,-3961300.0
